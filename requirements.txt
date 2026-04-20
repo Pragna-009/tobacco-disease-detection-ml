@@ -1,0 +1,24 @@
+# Core ML Libraries
+tensorflow==2.15.0
+scikit-learn==1.3.2
+numpy==1.24.3
+pandas==2.1.4
+
+# Image Processing
+opencv-python==4.8.1.78
+Pillow==10.1.0
+scikit-image==0.22.0
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Web Framework
+streamlit==1.29.0
+streamlit-option-menu==0.3.6
+
+# Utilities
+joblib==1.3.2
+imbalanced-learn==0.11.0
+scipy==1.11.4
