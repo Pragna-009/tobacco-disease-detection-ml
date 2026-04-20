@@ -1,0 +1,130 @@
+{
+  "random_forest": {
+    "model_name": "Random Forest",
+    "accuracy": 0.9590163934426229,
+    "per_class_metrics": {
+      "FROG_EYE_LEAF_SPOT": {
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1_score": 0.9333333333333333,
+        "support": 30
+      },
+      "HEALTHY_LEAF": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 30
+      },
+      "POWDERY_MILDEW": {
+        "precision": 0.967741935483871,
+        "recall": 0.967741935483871,
+        "f1_score": 0.967741935483871,
+        "support": 31
+      },
+      "TOBACCO_MOSAIC_VIRUS": {
+        "precision": 0.9354838709677419,
+        "recall": 0.9354838709677419,
+        "f1_score": 0.9354838709677419,
+        "support": 31
+      }
+    },
+    "confusion_matrix": [
+      [
+        28,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        30,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        30,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        29
+      ]
+    ],
+    "training_time": 0.9218242168426514
+  },
+  "svm": {
+    "model_name": "SVM",
+    "accuracy": 0.9672131147540983,
+    "per_class_metrics": {
+      "FROG_EYE_LEAF_SPOT": {
+        "precision": 0.9354838709677419,
+        "recall": 0.9666666666666667,
+        "f1_score": 0.9508196721311476,
+        "support": 30
+      },
+      "HEALTHY_LEAF": {
+        "precision": 0.967741935483871,
+        "recall": 1.0,
+        "f1_score": 0.9836065573770492,
+        "support": 30
+      },
+      "POWDERY_MILDEW": {
+        "precision": 1.0,
+        "recall": 0.9354838709677419,
+        "f1_score": 0.9666666666666666,
+        "support": 31
+      },
+      "TOBACCO_MOSAIC_VIRUS": {
+        "precision": 0.967741935483871,
+        "recall": 0.967741935483871,
+        "f1_score": 0.967741935483871,
+        "support": 31
+      }
+    },
+    "confusion_matrix": [
+      [
+        29,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        30,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        29,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        30
+      ]
+    ],
+    "training_time": 0.20093393325805664
+  },
+  "dataset_info": {
+    "total_samples": 812,
+    "train_samples": 568,
+    "val_samples": 122,
+    "test_samples": 122,
+    "num_classes": 4,
+    "class_names": [
+      "FROG_EYE_LEAF_SPOT",
+      "HEALTHY_LEAF",
+      "POWDERY_MILDEW",
+      "TOBACCO_MOSAIC_VIRUS"
+    ],
+    "feature_vector_size": 231
+  }
+}
