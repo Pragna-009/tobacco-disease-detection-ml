@@ -50,18 +50,58 @@ This project automates plant disease detection through image classification. It 
 
 ---
 
+## Demo
+
+### Full Demo (Includes Model Comparison)
+
+> GitHub does not support inline video playback for `.mp4` files directly in markdown.
+> Click the link below to download and watch the full demo:
+
+[Watch Full Demo](https://github.com/Pragna-009/tobacco-disease-detection-ml/blob/main/assets/full_demo.mp4)
+
+---
+
 ## Project Structure
 
 ```
-tobacco-disease-detection/
-app/ # Streamlit application
-training/ # Model training scripts
-models/ # Saved model files
-evaluation/ # Evaluation results and metrics
-data/ # Dataset directory
-requirements.txt
-retrain_all_models.py
-setup_and_train.py
+tobacco-disease-detection-ml/
+│
+├── app/                            # Streamlit application
+│   ├── streamlit_app.py            # Main UI
+│   └── inference.py                # Prediction logic
+│
+├── training/                       # Model training scripts
+│   ├── train_efficientnet.py
+│   ├── train_mobilenet.py
+│   ├── train_cnn.py
+│   └── train_traditional_ml.py
+│
+├── models/                         # Saved trained models (not pushed if large)
+│   ├── efficientnet/
+│   ├── mobilenet/
+│   ├── cnn/
+│   └── traditional_ml/
+│
+├── evaluation/                     # Model evaluation results
+│   ├── confusion_matrices/
+│   └── metrics/
+│
+├── assets/                         # Images and videos for README
+│   ├── app_ui.png
+│   ├── model_comparison.png
+│   ├── demo.mp4
+│   └── full_demo.mp4
+│
+├── data/                           # Dataset (not uploaded to GitHub)
+│
+├── notebooks/                      # Optional experiments
+│   └── experiments.ipynb
+│
+├── requirements.txt                # Dependencies
+├── retrain_all_models.py           # Train all models
+├── setup_and_train.py              # Setup and guided training
+├── .gitignore
+└── README.md
 ```
 
 ---
