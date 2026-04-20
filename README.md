@@ -102,7 +102,7 @@ Then open your browser at: [http://localhost:8501](http://localhost:8501)
 
 ---
 
-## 🧭 Usage
+## Usage
 
 1. Select a model from the dropdown
 2. Upload a tobacco leaf image
